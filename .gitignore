@@ -4,3 +4,6 @@
 
 # Claude Code personal settings
 .claude/settings.local.json
+
+# Personal Claude Code instructions (points to private portfolio data)
+CLAUDE.local.md
